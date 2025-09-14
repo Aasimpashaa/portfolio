@@ -35,18 +35,6 @@ export function Hero() {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-4xl mx-auto">
-          {/* Avatar */}
-          <motion.div
-            initial={{ scale: 0, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="mb-8"
-          >
-            <Avatar className="w-32 h-32 mx-auto ring-4 ring-blue-500/20 ring-offset-4 ring-offset-background">
-              <AvatarImage src="https://images.pexels.com/photos/1212984/pexels-photo-1212984.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Aasim Pasha" />
-              <AvatarFallback className="text-2xl font-bold">AP</AvatarFallback>
-            </Avatar>
-          </motion.div>
 
           {/* Name and Title */}
           <motion.div
@@ -61,7 +49,7 @@ export function Hero() {
               </span>
             </h1>
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-medium text-muted-foreground mb-2">
-              AI & ML Student | Full Stack Enthusiast
+              AI & ML Student | GenAI Enthusiast
             </h2>
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
               Bengaluru, India
@@ -75,7 +63,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto mb-8 leading-relaxed"
           >
-            I'm a third-year BE student in Artificial Intelligence & Machine Learning, passionate about building practical ML systems and full-stack tools. Currently exploring ML for agriculture and explainable AI.
+            I'm a Final-year BE student in Artificial Intelligence & Machine Learning, passionate about building practical ML systems and full-stack tools. Currently exploring ML for agriculture and explainable AI.
           </motion.p>
 
           {/* CTA Buttons */}

@@ -11,19 +11,12 @@ import { ExternalLink, Github, Calendar, User, Target, Lightbulb } from 'lucide-
 import { projects, type Project } from '@/lib/projects';
 import Image from 'next/image';
 
-const categories = ['All', 'ML', 'AI', 'Web', 'IoT'];
-
 export function Projects() {
   const [ref, inView] = useInView({
     triggerOnce: true,
     threshold: 0.1,
   });
-  const [selectedCategory, setSelectedCategory] = useState('All');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-
-  const filteredProjects = selectedCategory === 'All' 
-    ? projects 
-    : projects.filter(project => project.category === selectedCategory);
 
   return (
     <section id="projects" className="py-20" ref={ref}>
@@ -38,32 +31,9 @@ export function Projects() {
           <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-teal-600 mx-auto mb-8"></div>
         </motion.div>
 
-        {/* Filter Buttons */}
-        <motion.div
-          initial={{ y: 30, opacity: 0 }}
-          animate={inView ? { y: 0, opacity: 1 } : { y: 30, opacity: 0 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="flex flex-wrap justify-center gap-3 mb-12"
-        >
-          {categories.map((category) => (
-            <Button
-              key={category}
-              variant={selectedCategory === category ? 'default' : 'outline'}
-              onClick={() => setSelectedCategory(category)}
-              className={`px-6 py-2 ${
-                selectedCategory === category
-                  ? 'bg-gradient-to-r from-blue-600 to-teal-600 text-white'
-                  : ''
-              }`}
-            >
-              {category}
-            </Button>
-          ))}
-        </motion.div>
-
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-          {filteredProjects.map((project, index) => (
+          {projects.map((project, index) => (
             <motion.div
               key={project.id}
               initial={{ y: 50, opacity: 0 }}

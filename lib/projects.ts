@@ -51,8 +51,8 @@ export const projects: Project[] = [
     category: 'AI',
     date: 'December 2024',
     status: 'completed',
-    githubUrl: 'https://github.com/Aasimpashaa',
-    liveUrl: '#',
+    githubUrl: 'https://github.com/Aasimpashaa/AI-Code-Explainer',
+    liveUrl: 'https://ai-code-explainer-aasim.streamlit.app/',
     imageUrl: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800',
     role: 'Solo Developer',
     keyFeatures: [

@@ -111,13 +111,13 @@ export function Contact() {
           </p>
         </motion.div>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Contact Information */}
+        {/* Centered Let's Connect Section */}
+        <div className="max-w-3xl mx-auto">
           <motion.div
             initial={{ x: -50, opacity: 0 }}
             animate={inView ? { x: 0, opacity: 1 } : { x: -50, opacity: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="space-y-6"
+            className="space-y-6 text-center"
           >
             <div>
               <h3 className="text-2xl font-semibold mb-6">Let's Connect</h3>
@@ -145,7 +145,7 @@ export function Contact() {
                         <div className={`p-3 bg-gradient-to-r ${method.color} rounded-lg`}>
                           <method.icon className="h-5 w-5 text-white" />
                         </div>
-                        <div>
+                        <div className="text-left">
                           <h4 className="font-semibold">{method.label}</h4>
                           <p className="text-muted-foreground text-sm">{method.value}</p>
                         </div>
@@ -156,113 +156,113 @@ export function Contact() {
               ))}
             </div>
           </motion.div>
-
-          {/* Contact Form */}
-          <motion.div
-            initial={{ x: 50, opacity: 0 }}
-            animate={inView ? { x: 0, opacity: 1 } : { x: 50, opacity: 0 }}
-            transition={{ duration: 0.5, delay: 0.4 }}
-          >
-            <Card className="h-fit">
-              <CardHeader>
-                <CardTitle>Send a Message</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <Form {...form}>
-                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                    <FormField
-                      control={form.control}
-                      name="name"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Name</FormLabel>
-                          <FormControl>
-                            <Input placeholder="Your name" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-
-                    <FormField
-                      control={form.control}
-                      name="email"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Email</FormLabel>
-                          <FormControl>
-                            <Input placeholder="your.email@example.com" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-
-                    <FormField
-                      control={form.control}
-                      name="message"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Message</FormLabel>
-                          <FormControl>
-                            <Textarea
-                              placeholder="Tell me about your project, idea, or just say hello!"
-                              rows={5}
-                              {...field}
-                            />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-
-                    <Button
-                      type="submit"
-                      disabled={isSubmitting}
-                      className="w-full bg-gradient-to-r from-blue-600 to-teal-600 hover:from-blue-700 hover:to-teal-700"
-                    >
-                      {isSubmitting ? (
-                        <>
-                          <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                          Sending...
-                        </>
-                      ) : (
-                        <>
-                          <Send className="mr-2 h-4 w-4" />
-                          Send Message
-                        </>
-                      )}
-                    </Button>
-
-                    {submitStatus === 'success' && (
-                      <motion.div
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        className="p-4 bg-green-50 dark:bg-green-950 border border-green-200 dark:border-green-800 rounded-lg"
-                      >
-                        <p className="text-green-800 dark:text-green-200 text-sm">
-                          Thanks for your message! I'll get back to you soon.
-                        </p>
-                      </motion.div>
-                    )}
-
-                    {submitStatus === 'error' && (
-                      <motion.div
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        className="p-4 bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800 rounded-lg"
-                      >
-                        <p className="text-red-800 dark:text-red-200 text-sm">
-                          There was an error sending your message. Please try again or contact me directly.
-                        </p>
-                      </motion.div>
-                    )}
-                  </form>
-                </Form>
-              </CardContent>
-            </Card>
-          </motion.div>
         </div>
+
+        {/* Contact Form (kept commented as requested) */}
+        {/* <motion.div
+          initial={{ x: 50, opacity: 0 }}
+          animate={inView ? { x: 0, opacity: 1 } : { x: 50, opacity: 0 }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+        >
+          <Card className="h-fit">
+            <CardHeader>
+              <CardTitle>Send a Message</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                  <FormField
+                    control={form.control}
+                    name="name"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Name</FormLabel>
+                        <FormControl>
+                          <Input placeholder="Your name" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="email"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Email</FormLabel>
+                        <FormControl>
+                          <Input placeholder="your.email@example.com" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="message"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Message</FormLabel>
+                        <FormControl>
+                          <Textarea
+                            placeholder="Tell me about your project, idea, or just say hello!"
+                            rows={5}
+                            {...field}
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <Button
+                    type="submit"
+                    disabled={isSubmitting}
+                    className="w-full bg-gradient-to-r from-blue-600 to-teal-600 hover:from-blue-700 hover:to-teal-700"
+                  >
+                    {isSubmitting ? (
+                      <>
+                        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                        Sending...
+                      </>
+                    ) : (
+                      <>
+                        <Send className="mr-2 h-4 w-4" />
+                        Send Message
+                      </>
+                    )}
+                  </Button>
+
+                  {submitStatus === 'success' && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      className="p-4 bg-green-50 dark:bg-green-950 border border-green-200 dark:border-green-800 rounded-lg"
+                    >
+                      <p className="text-green-800 dark:text-green-200 text-sm">
+                        Thanks for your message! I'll get back to you soon.
+                      </p>
+                    </motion.div>
+                  )}
+
+                  {submitStatus === 'error' && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      className="p-4 bg-red-50 dark:bg-red-950 border border-red-200 dark:border-red-800 rounded-lg"
+                    >
+                      <p className="text-red-800 dark:text-red-200 text-sm">
+                        There was an error sending your message. Please try again or contact me directly.
+                      </p>
+                    </motion.div>
+                  )}
+                </form>
+              </Form>
+            </CardContent>
+          </Card>
+        </motion.div> */}
       </div>
     </section>
   );
