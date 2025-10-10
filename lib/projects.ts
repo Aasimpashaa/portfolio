@@ -9,7 +9,6 @@ export interface Project {
   status: 'completed' | 'in-progress';
   githubUrl?: string;
   liveUrl?: string;
-  imageUrl: string;
   role: string;
   keyFeatures: string[];
   learnings: string[];
@@ -26,7 +25,6 @@ export const projects: Project[] = [
     date: 'June 2025',
     status: 'in-progress',
     githubUrl: 'https://github.com/Aasimpashaa',
-    imageUrl: 'https://images.pexels.com/photos/2132227/pexels-photo-2132227.jpeg?auto=compress&cs=tinysrgb&w=800',
     role: 'Team Lead & Full-Stack Developer',
     keyFeatures: [
       'Real-time IoT sensor data collection and monitoring',
@@ -47,13 +45,12 @@ export const projects: Project[] = [
     title: 'AI Code Explainer',
     description: 'Built a web app that explains Python code using AI with Streamlit UI and integrated GROQ LLaMA 3 API for natural language explanations.',
     longDescription: 'An intelligent code explanation tool that helps developers understand complex Python code through natural language explanations. The application uses state-of-the-art language models to provide detailed, contextual explanations of code functionality.',
-    technologies: ['Python', 'Streamlit', 'GROQ API', 'LLaMA 3', 'NLP'],
+    technologies: ['Python', 'Streamlit', 'GROQ API', 'LLaMA 3'],
     category: 'AI',
     date: 'December 2024',
     status: 'completed',
     githubUrl: 'https://github.com/Aasimpashaa/AI-Code-Explainer',
     liveUrl: 'https://ai-code-explainer-aasim.streamlit.app/',
-    imageUrl: 'https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800',
     role: 'Solo Developer',
     keyFeatures: [
       'Code parsing and syntax analysis',

@@ -44,13 +44,13 @@ export function Projects() {
             >
               <Card className="h-full overflow-hidden hover:shadow-xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-gray-50/50 dark:from-gray-900 dark:to-gray-800/50">
                 <div className="relative overflow-hidden">
-                  <Image
+                  {/* <Image
                     src={project.imageUrl}
                     alt={project.title}
                     width={600}
                     height={300}
                     className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
+                  /> */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-6">
                     <Button
                       onClick={() => setSelectedProject(project)}
@@ -102,6 +102,14 @@ export function Projects() {
                   </div>
 
                   <div className="flex gap-3 pt-2">
+                    <Button
+                      variant="default"
+                      size="sm"
+                      onClick={() => setSelectedProject(project)}
+                      className="flex items-center gap-2"
+                    >
+                      View Details
+                    </Button>
                     {project.githubUrl && (
                       <Button
                         variant="outline"
@@ -143,16 +151,6 @@ export function Projects() {
                 </DialogHeader>
                 
                 <div className="space-y-6">
-                  <div className="relative">
-                    <Image
-                      src={selectedProject.imageUrl}
-                      alt={selectedProject.title}
-                      width={800}
-                      height={400}
-                      className="w-full h-64 object-cover rounded-lg"
-                    />
-                  </div>
-
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div className="md:col-span-2 space-y-6">
                       <div>
