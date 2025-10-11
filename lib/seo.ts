@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 
 export const defaultSEO: Metadata = {
+  metadataBase: new URL('https://aasimpasha.vercel.app'),
   title: 'Aasim Pasha — AI & ML Student | Full Stack Enthusiast',
   description: 'Third-year BE student in Artificial Intelligence & Machine Learning, passionate about building practical ML systems and full-stack tools. Based in Bengaluru, India.',
   keywords: [

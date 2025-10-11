@@ -4,7 +4,7 @@ export interface Project {
   description: string;
   longDescription: string;
   technologies: string[];
-  category: 'ML' | 'AI' | 'Web' | 'IoT';
+  category: 'ML' | 'AI' | 'Web' | 'IoT' | 'AI & IoT' | 'Programming Languages' | 'ML & AI' | 'CV & NLP' | 'Data & Analytics' | 'Development & Cloud' | 'IoT & Hardware';
   date: string;
   status: 'completed' | 'in-progress';
   githubUrl?: string;
