@@ -7,8 +7,6 @@ import { MapPin, Mail, Phone, Globe } from 'lucide-react';
 
 const contactInfo = [
   { icon: MapPin, label: 'Location', value: 'Bengaluru, India' },
-  { icon: Mail, label: 'Email', value: 'aasimafsarpasha@gmail.com', link: 'mailto:aasimafsarpasha@gmail.com' },
-  { icon: Phone, label: 'Phone', value: '+91 9886570513', link: 'tel:+919886570513' },
   { icon: Globe, label: 'Languages', value: 'English, Kannada, Hindi' },
 ];
 
@@ -41,10 +39,10 @@ export function About() {
             <Card className="p-8">
               <CardContent className="p-0">
                 <p className="text-lg leading-relaxed text-muted-foreground mb-6">
-                  I'm studying AI & ML at SJB Institute of Technology (2022–2026). I enjoy building end-to-end ML projects — from sensor data collection to model deployment and dashboards. I'm proficient in Python and familiar with frameworks like TensorFlow and OpenCV.
+                  I'm studying AI & ML at SJB Institute of Technology (2022–2026). I enjoy building end-to-end ML projects — from sensor data collection to model deployment and dashboards. I'm proficient in Java, Python and familiar with frameworks/tools like PyTorch, Straemlit,TensorFlow and OpenCV.
                 </p>
                 <p className="text-lg leading-relaxed text-muted-foreground">
-                  I'm open to internships and collaboration opportunities where I can apply my skills in artificial intelligence and machine learning to solve real-world problems.
+                  I'm open to internships and collaboration opportunities where I can apply my skills in Artificial Intelligence and Machine Learning to solve real-world problems.
                 </p>
               </CardContent>
             </Card>

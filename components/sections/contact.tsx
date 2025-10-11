@@ -106,8 +106,11 @@ export function Contact() {
         >
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Get In Touch</h2>
           <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-teal-600 mx-auto mb-8"></div>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-2">
             I'm always open to discussing new opportunities, collaborations, or just having a chat about technology and innovation.
+          </p>
+          <p className="text-muted-foreground mb-4">
+            Feel free to reach out through any of these channels. I typically respond within 24 hours.
           </p>
         </motion.div>
 
@@ -117,15 +120,8 @@ export function Contact() {
             initial={{ x: -50, opacity: 0 }}
             animate={inView ? { x: 0, opacity: 1 } : { x: -50, opacity: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="space-y-6 text-center"
+            className="space-y-1 text-center"
           >
-            <div>
-              <h3 className="text-2xl font-semibold mb-6">Let's Connect</h3>
-              <p className="text-muted-foreground mb-8">
-                Feel free to reach out through any of these channels. I typically respond within 24 hours.
-              </p>
-            </div>
-
             <div className="space-y-4">
               {contactMethods.map((method, index) => (
                 <motion.a

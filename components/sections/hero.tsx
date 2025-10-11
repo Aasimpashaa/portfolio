@@ -63,7 +63,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto mb-8 leading-relaxed"
           >
-            I'm a Final-year BE student in Artificial Intelligence & Machine Learning, passionate about building practical ML systems and full-stack tools. Currently exploring ML for agriculture and explainable AI.
+            I'm a Final-year BE student in Artificial Intelligence & Machine Learning, passionate about building practical ML systems and full-stack projects. Currently exploring ML and explainable AI.
           </motion.p>
 
           {/* CTA Buttons */}

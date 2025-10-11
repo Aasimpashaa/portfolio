@@ -20,22 +20,23 @@ export const projects: Project[] = [
     title: 'AI-Powered Smart Agriculture System',
     description: 'Leading a team of 4 building an AI-based agriculture system using IoT sensors, TensorFlow, and OpenCV for crop monitoring and predictive analytics.',
     longDescription: 'A comprehensive smart agriculture solution that combines IoT sensors, computer vision, and machine learning to provide farmers with real-time insights and predictive analytics. The system monitors soil conditions, weather patterns, and crop health to optimize farming practices.',
-    technologies: ['TensorFlow', 'OpenCV', 'IoT Sensors', 'Python', 'React', 'Node.js', 'MongoDB'],
-    category: 'IoT',
-    date: 'June 2025',
+    technologies: ['TensorFlow', 'OpenCV', 'IoT Sensors', 'Python', 'React', 'Node.js', 'SQLite'],
+    category: 'AI & IoT',
+    date: 'Feb 2025',
     status: 'in-progress',
     githubUrl: 'https://github.com/Aasimpashaa',
+    liveUrl: 'https://github.com/Aasimpashaa',
     role: 'Team Lead & Full-Stack Developer',
     keyFeatures: [
       'Real-time IoT sensor data collection and monitoring',
       'Computer vision for crop health assessment',
+      'Build a CNN model for plant disease detection with 94.4% accuracy',
       'Predictive analytics using TensorFlow models',
-      'Interactive dashboard with live farm metrics',
-      'Alert system for anomaly detection'
+      'Interactive dashboard with live farm metrics'
     ],
     learnings: [
       'Advanced IoT integration with cloud platforms',
-      'Computer vision techniques for agricultural applications',
+      'Computer vision, CNN model for crop health assessment',
       'Team leadership and project management skills',
       'Real-time data processing and visualization'
     ]
@@ -74,24 +75,24 @@ export const skills = [
     skills: [
       { name: 'Python', level: 85 },
       { name: 'Java', level: 60 },
-      { name: 'SQL', level: 70 }
+      { name: 'SQL', level: 80 }
     ]
   },
   {
     category: 'ML & AI',
     skills: [
-      { name: 'TensorFlow', level: 80 },
-      { name: 'PyTorch', level: 75 },
+      { name: 'TensorFlow', level: 70 },
+      { name: 'PyTorch', level: 50 },
       { name: 'Scikit-Learn', level: 85 },
-      { name: 'LLMs', level: 70 }
+      { name: 'LLMs', level: 80 }
     ]
   },
   {
     category: 'CV & NLP',
     skills: [
-      { name: 'OpenCV', level: 80 },
-      { name: 'Generative AI', level: 75 },
-      { name: 'NLP', level: 70 }
+      { name: 'OpenCV', level: 50 },
+      { name: 'Generative AI', level: 85 },
+      { name: 'NLP', level: 60 }
     ]
   },
   {
@@ -99,8 +100,8 @@ export const skills = [
     skills: [
       { name: 'Pandas', level: 90 },
       { name: 'NumPy', level: 85 },
-      { name: 'Matplotlib', level: 80 },
-      { name: 'Seaborn', level: 75 }
+      { name: 'Matplotlib', level: 90 },
+      { name: 'Seaborn', level: 95 }
     ]
   },
   {
@@ -109,14 +110,14 @@ export const skills = [
       { name: 'GitHub', level: 85 },
       { name: 'Flask', level: 75 },
       { name: 'Streamlit', level: 80 },
-      { name: 'Jupyter', level: 90 }
+      { name: 'Jupyter', level: 95 }
     ]
   },
   {
     category: 'IoT & Hardware',
     skills: [
       { name: 'Arduino', level: 75 },
-      { name: 'Raspberry Pi', level: 70 }
+      { name: 'Raspberry Pi', level: 50 }
     ]
   }
 ];
