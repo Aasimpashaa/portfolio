@@ -84,7 +84,7 @@ export function Hero() {
             <Button
               variant="outline"
               size="lg"
-              onClick={() => window.open('/1JB22AI002_AASIM_RESUME.pdf', '_blank')}
+              onClick={() => window.open('/Aasim_Pasha_Resume.pdf', '_blank')}
               className="px-8 py-3 text-lg"
             >
               <Download className="mr-2 h-4 w-4" />

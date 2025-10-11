@@ -63,7 +63,7 @@ export function Header() {
             <Button
               variant="outline"
               size="sm"
-              onClick={() => window.open('/1JB22AI002_AASIM_RESUME.pdf', '_blank')}
+              onClick={() => window.open('/Aasim_Pasha_Resume.pdf', '_blank')}
               className="flex items-center gap-2"
             >
               <Download className="h-4 w-4" />
@@ -113,7 +113,7 @@ export function Header() {
                   <Button
                     variant="outline"
                     size="sm"
-                    onClick={() => window.open('/resume.pdf', '_blank')}
+                    onClick={() => window.open('/Aasim_Pasha_Resume.pdf', '_blank')}
                     className="w-full flex items-center justify-center gap-2"
                   >
                     <Download className="h-4 w-4" />

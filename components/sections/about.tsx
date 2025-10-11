@@ -65,16 +65,7 @@ export function About() {
                       <h3 className="font-semibold text-sm text-muted-foreground uppercase tracking-wide">
                         {info.label}
                       </h3>
-                      {info.link ? (
-                        <a
-                          href={info.link}
-                          className="text-lg font-medium hover:text-blue-600 transition-colors"
-                        >
-                          {info.value}
-                        </a>
-                      ) : (
-                        <p className="text-lg font-medium">{info.value}</p>
-                      )}
+                      <p className="text-lg font-medium">{info.value}</p>
                     </div>
                   </CardContent>
                 </Card>
